@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="settings_playback_subtitle_auto_sync">字幕自动同步</string>
-    <string name="settings_playback_subtitle_auto_sync_description">播放开始时自动同步首选插件字幕。需要设置首选字幕语言。</string>
+    <string name="settings_playback_subtitle_auto_sync_description">将所选插件字幕与视频内嵌字幕的时间轴对齐。</string>
     <string name="settings_playback_auto_sync_mode_aggressive">自动同步搜索：彻底</string>
     <string name="settings_playback_auto_sync_mode_aggressive_description">同步前会继续比对其他字幕和内嵌字幕轨，以找到更接近的匹配。只会应用有把握的匹配。</string>
     <string name="settings_playback_auto_sync_mode_passive">自动同步搜索：快速</string>
