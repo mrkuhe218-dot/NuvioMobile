@@ -7,7 +7,6 @@ import nuvio.composeapp.generated.resources.lang_bengali
 import nuvio.composeapp.generated.resources.lang_bulgarian
 import nuvio.composeapp.generated.resources.lang_croatian
 import nuvio.composeapp.generated.resources.lang_czech
-import nuvio.composeapp.generated.resources.lang_chinese_simplified
 import nuvio.composeapp.generated.resources.lang_dutch
 import nuvio.composeapp.generated.resources.lang_english
 import nuvio.composeapp.generated.resources.lang_french
@@ -43,7 +42,6 @@ enum class AppLanguage(
     BULGARIAN("bg", Res.string.lang_bulgarian),
     CROATIAN("hr", Res.string.lang_croatian),
     CZECH("cs", Res.string.lang_czech),
-    CHINESE_SIMPLIFIED("zh", Res.string.lang_chinese_simplified),
     DUTCH("nl", Res.string.lang_dutch),
     ENGLISH("en", Res.string.lang_english),
     FRENCH("fr", Res.string.lang_french),
